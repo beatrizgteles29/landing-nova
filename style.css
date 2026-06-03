@@ -1,0 +1,141 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+nav{
+    background:linear-gradient(to right,#ff1493,#8b008b);
+    padding:20px;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:.5s;
+}
+
+nav a:hover{
+    color:black;
+    transform:scale(1.1);
+}
+
+.banner{
+    height:500px;
+    background:url("./img/banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+.banner h1{
+    font-size:60px;
+    text-shadow:2px 2px 10px black;
+}
+
+.banner p{
+    font-size:22px;
+}
+
+.titulo{
+    text-align:center;
+    margin:40px 0;
+    color:#ff69b4;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    padding:20px;
+}
+
+.card{
+    width:280px;
+    background:#222;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.5s;
+    box-shadow:0 5px 15px rgba(255,20,147,.4);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h2{
+    padding:15px;
+    color:#ff69b4;
+}
+
+.card p{
+    padding:0 15px 20px;
+}
+
+.conteudo{
+    width:80%;
+    margin:auto;
+    padding:40px;
+    text-align:center;
+    line-height:1.8;
+}
+
+.contato{
+    text-align:center;
+    padding:50px;
+}
+
+footer{
+    margin-top:50px;
+    background:#de11b9;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .banner h1{
+        font-size:40px;
+    }
+}
+
+.email-contato{
+    margin-top:20px;
+    color: #ff69b4;
+}
+
+.email-contato a{
+    color:#ff69b4;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.email-contato a:hover{
+    color:#ff1493;
+}
